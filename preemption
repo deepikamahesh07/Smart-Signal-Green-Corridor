@@ -1,0 +1,12 @@
+<routes>
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5" maxSpeed="16.67"/>
+    <vType id="ambulance" vClass="emergency" accel="3.2" decel="5.0" sigma="0.2" length="6" maxSpeed="22.22" guiShape="emergency" color="1,0,0"/>
+
+    <route id="r_east" edges="e_w_j1 e_j1_j2 e_j2_j3 e_j3_e"/>
+    <route id="r_west" edges="e_e_j3 e_j3_j2 e_j2_j1 e_j1_w"/>
+
+    <flow id="f_east" type="car" route="r_east" begin="0" end="1200" vehsPerHour="900"/>
+    <flow id="f_west" type="car" route="r_west" begin="0" end="1200" vehsPerHour="700"/>
+
+    <vehicle id="amb_01" type="ambulance" route="r_east" depart="120"/>
+</routes>
